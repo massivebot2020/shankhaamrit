@@ -258,7 +258,7 @@ footer a{{color:var(--gold-soft)}}
 <h2>और कथाएँ · More stories</h2>
 <div class="grid">{related}</div>
 </div></main>
-<footer><div class="wrap">© Shankha Amrit · Made by Santosh Roy · <a href="/">shankhaamrit.com</a></div></footer>
+<footer><div class="wrap">© Shankha Amrit · Made by Santosh Roy · <a href="/">shankhaamrit.com</a> · Collaborations &amp; Business: <a href="mailto:mangoman.app@gmail.com">mangoman.app@gmail.com</a></div></footer>
 </body>
 </html>
 """
@@ -359,6 +359,7 @@ def main(src=None):
                 "inLanguage": ["hi", "ml"]},
                {"@context": "https://schema.org", "@type": "Organization", "name": "Shankha Amrit",
                 "url": SITE + "/", "logo": SITE + "/favicon.svg",
+                "email": "mangoman.app@gmail.com",
                 "sameAs": ["https://www.youtube.com/@ShankhaAmrit"]},
                {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
                    {"@type": "ListItem", "position": i + 1, "url": page_url(v),
